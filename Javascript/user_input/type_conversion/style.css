@@ -1,0 +1,54 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers vertically */
+  align-items: center;     /* Centers horizontally */
+  min-height: 100vh;       /* Makes body full screen height */
+  margin: 0;
+}
+
+#d1 {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid #0a0808;
+  border-radius: 25px;
+}
+#submit{
+    text-align: center;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Adds clean spacing between inputs and button */
+}
+
+button {
+  align-self: center; /* Centers only the button while keeping labels left-aligned */
+  padding: 6px 16px;
+}
+.dd{
+    display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers vertically */
+  align-items: center;     /* Centers horizontally */
+         /* Makes body full screen height */
+  margin: 0;
+  width: 300px;
+  padding: 20px;
+  border: 2px solid #0a0808;
+  border-radius: 25px;
+
+
+    color: rgb(237, 196, 143);
+    background-color:rgb(22, 78, 127);
+
+}
+#name1{
+    border-radius: 25px;
+}
+#pass{
+    border-radius: 25px;
+}
+.dd:hover{
+ background-color: rgb(76, 122, 200);
+}
