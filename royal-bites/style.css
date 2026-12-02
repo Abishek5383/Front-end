@@ -1,0 +1,188 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 15px 30px;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 1px solid #888;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.navlinks a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-table {
+    width: 100%;
+    margin: 20px 0;
+    border-bottom: 1px solid #888;
+    padding-bottom: 20px;
+}
+
+.img1 {
+    width: 220px;
+    height: auto;
+    margin-right: 25px;
+    display: block;
+}
+
+.hero-table h1, .hero-table h2, .hero-table p {
+    margin: 6px 0;
+}
+
+/* "Our Menu" Heading with Side Lines */
+.menu-header {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.menu-header::before,
+.menu-header::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #888;
+}
+
+.menu-header span {
+    padding: 0 15px;
+}
+
+/* Menu Cards Table */
+#menu {
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 15px 0;
+    margin-bottom: 25px;
+}
+
+#menu td {
+    padding: 0;
+    vertical-align: top;
+    height: auto;
+}
+
+.box {
+    border: 1px solid #888;
+    padding: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    background-color: #fff;
+}
+
+/* Targets both .box img and class="r" so images fit cleanly */
+.box img, .box img.r {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.box h3 {
+    margin: 4px 0;
+    font-size: 18px;
+}
+
+.box .desc {
+    margin: 3px 0 6px;
+    font-size: 14px;
+}
+
+.box .price {
+    margin: 3px 0 10px;
+    font-weight: bold;
+    color: #b22222;
+    font-size: 16px;
+}
+
+.box button {
+    width: auto;
+    padding: 5px 14px;
+    cursor: pointer;
+}
+
+/* Bottom Section: Order Form + About/Contact */
+.bottom-section {
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 15px 0;
+}
+
+.order-cell, .info-cell {
+    border: 1px solid #888;
+    vertical-align: top;
+    padding: 15px 20px;
+    height: auto;
+}
+
+#tab2 h2, #about h2, #contact h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Form Alignment */
+.form-table {
+    width: 100%;
+}
+
+.form-table td {
+    padding: 5px 0;
+}
+
+.form-table td:first-child {
+    width: 130px;
+}
+
+.form-table input, .form-table select {
+    width: 220px;
+    padding: 4px 6px;
+}
+
+.btn-group {
+    margin-top: 12px;
+}
+
+.btn-group button {
+    padding: 5px 12px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* About Us & Contact Us Spacing */
+#about {
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #888;
+}
+
+#about p, #contact p {
+    margin: 4px 0;
+    line-height: 1.35;
+}
