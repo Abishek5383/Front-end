@@ -3,16 +3,13 @@
   margin: 0;
   padding: 0;
 }
-
 body {
     font-family: 'Times New Roman', Times, serif;
     margin: 0;
     padding: 15px 30px;
     background-color: #161313;
-    color: #f5f3f3;
-    
+    color: #f5f3f3;  
 }
-
 /* Navbar */
 .navbar {
     display: flex;
@@ -115,7 +112,6 @@ body {
   border-radius: 24px;         /* Creates the rounded capsule shape */
   margin: 8px 0 12px;          /* Spacing above and below the capsule */
 }
-
 /* Targets both .box img and class="r" so images fit cleanly */
 .box img, .box img.r {
     width: 100%;
