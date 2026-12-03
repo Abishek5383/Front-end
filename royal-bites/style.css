@@ -1,13 +1,16 @@
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
     font-family: 'Times New Roman', Times, serif;
     margin: 0;
     padding: 15px 30px;
-    background-color: #ffffff;
-    color: #000000;
+    background-color: #161313;
+    color: #f5f3f3;
+    
 }
 
 /* Navbar */
@@ -17,6 +20,8 @@ body {
     align-items: center;
     padding: 10px 20px;
     border-bottom: 1px solid #888;
+    background-color:#FFC63D;
+    color: #000;
 }
 
 .navbar h1 {
@@ -86,14 +91,29 @@ body {
 }
 
 .box {
-    border: 1px solid #888;
+    border: 1px solid #FFC63D;
     padding: 12px;
     text-align: center;
     display: flex;
     flex-direction: column;
     align-items: center;
     height: auto;
-    background-color: #fff;
+    color: #FFC63D;
+    background-color: #0c0a0a;
+}
+.desc{
+    font-size: medium;
+    color: #f5f3f3;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.price {
+  display: inline-block;       /* Shrinks background to fit only the text */
+  background-color: #f4b41a;   /* Warm gold/yellow matching your theme */
+  color: #1a1a1a;              /* Dark text for strong contrast */
+  font-weight: bold;
+  padding: 5px 5px;           /* Top/bottom and left/right spacing */
+  border-radius: 24px;         /* Creates the rounded capsule shape */
+  margin: 8px 0 12px;          /* Spacing above and below the capsule */
 }
 
 /* Targets both .box img and class="r" so images fit cleanly */
@@ -121,11 +141,19 @@ body {
     color: #b22222;
     font-size: 16px;
 }
+.btn1{
+    border-radius: 25px solid black;
+}
 
 .box button {
     width: auto;
     padding: 5px 14px;
-    cursor: pointer;
+    cursor:pointer;
+    border-radius: 60px solid black;
+    background-color: #FFC63D;
+}
+.box button:hover{
+    background-color: blanchedalmond;
 }
 
 /* Bottom Section: Order Form + About/Contact */
@@ -133,6 +161,7 @@ body {
     width: 100%;
     table-layout: fixed;
     border-spacing: 15px 0;
+    margin-bottom: 25px;
 }
 
 .order-cell, .info-cell {
@@ -167,12 +196,19 @@ body {
 
 .btn-group {
     margin-top: 12px;
+    
 }
 
 .btn-group button {
     padding: 5px 12px;
     margin-right: 8px;
     cursor: pointer;
+    border-radius: 20px solid black;
+    background-color: #FFC63D;
+}
+.btn-group button:hover{
+    background-color: blanchedalmond;
+    box-shadow: #000 #888;
 }
 
 /* About Us & Contact Us Spacing */
@@ -185,4 +221,17 @@ body {
 #about p, #contact p {
     margin: 4px 0;
     line-height: 1.35;
+}
+.pgr{
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+footer {
+  width: 100%;
+  background-color:#FFC63D; /* matches your gold/tan footer bar */
+  color: #1a1a1a;
+  text-align: center;
+  
+  clear: both;
 }
